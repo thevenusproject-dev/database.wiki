@@ -1,1 +1,1 @@
-See Navigation →
+See Pages →
