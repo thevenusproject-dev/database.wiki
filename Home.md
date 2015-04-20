@@ -1,1 +1,1 @@
-Welcome to the database wiki!
+See Navigation →
