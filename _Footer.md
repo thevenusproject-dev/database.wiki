@@ -1,0 +1,1 @@
+If you have any questions regarding TVP, feel free to [contact any member from current GitHub dev team].(https://github.com/orgs/thevenusproject-dev/people)
